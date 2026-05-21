@@ -19,7 +19,7 @@ Bot Telegram tự động nhắc nhở lịch họp với nhiều tính năng ti
 
 ```bash
 # Clone hoặc copy thư mục bot về máy
-cd meeting_bot
+cd bot_nhac_lich
 
 # Tạo virtual environment
 python3 -m venv venv
